@@ -7,10 +7,14 @@ For more information on this file, see
 https://docs.djangoproject.com/en/6.0/howto/deployment/asgi/
 """
 
+import utils.clients
+import utils.http_session
 import os
 
 from django.core.asgi import get_asgi_application
 
+import utils.transport
+import utils.session
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Project_Adwa.settings')
 
 application = get_asgi_application()
